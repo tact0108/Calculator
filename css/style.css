@@ -1,0 +1,57 @@
+body {
+    background-color: #FFFFFF;
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+main {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+p {
+    color: red;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+table {
+    border: 2px solid #DDDDDD;
+    border-radius: 10px;
+    height: 400px;
+    text-align: center;
+    width: 300px;
+}
+
+input {
+    border: 2px solid #DDDDDD;
+    border-radius: 20px;
+    font-size: 25px;
+    height: 70px;
+    width: 70px;
+}
+
+input:hover {
+    background-color: #DDDDDD;
+}
+
+input:active {
+    background-color: #999999;
+}
+
+.display {
+    background-color: #FFFFFF;
+    border: 2px solid #DDDDDD;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: right;
+    width: 250px;
+}
+
+.display:hover {
+    background-color: #FFFFFF;
+}

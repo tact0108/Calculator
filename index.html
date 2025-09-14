@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="パソコンやスマートフォンなどのブラウザで利用できる電卓です。足し算、引き算、掛け算、割り算の計算ができます。">
+    <title>Web電卓</title>
+    <!-- Favicon -->
+    <link rel="icon" href="../calculator/favicon.ico">
+    <!-- Noto Sans Japanese -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@3.0.0/destyle.css">
+    <link rel="stylesheet" href="../calculator/css/style.css">
+    <!-- JavaScript -->
+    <script src="../calculator/js/main.js"></script>
+</head>
+
+<body>
+    <main>
+        <form name="calculator">
+            <p>音声が再生されます。音量にご注意ください！</p>
+            <table>
+                <!-- 液晶 -->
+                <tr>
+                    <td colspan="4">
+                        <input type="text" class="display" name="display" value="" disabled>
+                    </td>
+                </tr>
+                <!-- 上から１段目 -->
+                <tr>
+                    <td><input type="button" value="7" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="8" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="9" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="&divide;" onclick="get_calc(this)"></td>
+                </tr>
+                <!-- 上から２段目 -->
+                <tr>
+                    <td><input type="button" value="4" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="5" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="6" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="&times;" onclick="get_calc(this)"></td>
+                </tr>
+                <!-- 上から３段目 -->
+                <tr>
+                    <td><input type="button" value="1" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="2" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="3" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="&minus;" onclick="get_calc(this)"></td>
+                </tr>
+                <!-- 上から４段目 -->
+                <tr>
+                    <td><input type="button" value="0" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="C" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="&equals;" onclick="get_calc(this)"></td>
+                    <td><input type="button" value="&plus;" onclick="get_calc(this)"></td>
+                </tr>
+            </table>
+        </form>
+    </main>
+</body>
+
+</html>
