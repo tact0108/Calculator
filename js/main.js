@@ -1,5 +1,5 @@
 // 効果音ファイル
-const clickSound = new Audio("/calculator/sound/ポピッ.mp3");
+const clickSound = new Audio("../calculator/sound/poppi.mp3");
 
 function get_calc(btn) {
     const display = document.calculator.display;
